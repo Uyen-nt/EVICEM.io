@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>evi-CEM – Interpretable Medical Image Diagnosis</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description"
+        content="evi-CEM: An uncertainty-aware concept-based model for interpretable medical image diagnosis." />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Font Awesome (for contact icons) -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+<div class="page-shell">
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav-inner">
+      <div>
+        <div class="nav-title">evi-CEM</div>
+        <div class="nav-subtitle">Evidential Concept Embedding Model</div>
+      </div>
+      <nav class="nav-links">
+        <a href="#abstract">Abstract</a>
+        <a href="#data">Data</a>
+        <a href="#model">Model</a>
+        <a href="#demo">Demo</a>
+        <a href="#results">Results</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero-title">
+          An <span>Uncertainty-Aware</span> Concept-Based Model for
+          <span>Medical Image Diagnosis</span>
+        </h1>
+        <p class="hero-tagline">
+          Improving reliability and interpretability of deep learning models
+          through evidential learning and concept-level reasoning.
+        </p>
+      </div>
+    </section>
+
+    <!-- ABSTRACT -->
+    <section id="abstract">
+      <div class="container">
+        <h2 class="section-title">Abstract</h2>
+        <div class="card">
+          <p>
+            <strong>evi-CEM</strong> is a concept-based medical image analysis model
+            that combines uncertainty modeling and vision–language supervision,
+            designed to address the interpretability and overconfidence issues of
+            existing deep learning diagnostic models.
+          </p>
+        </div>
+
+        <div class="two-col mt-4">
+          <div class="card">
+            <h3 class="card-headline">Problem</h3>
+            <p>
+              Existing medical image models often lack interpretability and tend
+              to be overconfident, making their predictions difficult to trust in
+              clinical practice. Errors in clinical concept prediction can also
+              propagate and degrade final diagnostic performance.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 class="card-headline">Solution</h3>
+            <p>
+              evi-CEM first predicts clinically meaningful concepts and then uses
+              them for diagnosis, while explicitly modeling uncertainty to reduce
+              overconfidence. It further leverages vision–language models to
+              correct concept misalignment and applies uncertainty-based
+              interventions to improve diagnostic reliability.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DATA -->
+    <section id="data">
+      <div class="container">
+        <h2 class="section-title">Training Data</h2>
+
+        <div class="two-col">
+          <div class="media-card">
+            <img src="images/fitzpatrick17k.png" alt="Fitzpatrick17k dataset">
+            <p>
+              <strong>Fitzpatrick17k (F17k):</strong><br>
+              16,523 clinical dermatology images for skin disease diagnosis.
+            </p>
+          </div>
+
+          <div class="media-card">
+            <img src="images/skincon.png" alt="SkinCon dataset">
+            <p>
+              <strong>SkinCon (subset):</strong><br>
+              3,218 images with 48 dermatologist-annotated clinical concepts.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODEL -->
+    <section id="model">
+      <div class="container">
+        <h2 class="section-title">Model Architecture</h2>
+
+        <div class="media-card">
+          <img src="images/model_architecture.png" alt="evi-CEM architecture">
+        </div>
+
+        <div class="card mt-4">
+          <p>
+            The evi-CEM architecture extends Concept Bottleneck Models by
+            incorporating evidential learning to explicitly model uncertainty
+            in clinical concept predictions. This allows the model to:
+          </p>
+          <ul class="bullet-list">
+            <li>Quantify and reduce overconfidence in concept predictions</li>
+            <li>Improve the reliability of concept-based clinical diagnosis</li>
+            <li>
+              Correct concept misalignments when training with vision–language
+              models under incomplete concept supervision
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEMO (NEW) -->
+    <section id="demo">
+      <div class="container">
+        <h2 class="section-title">Demo</h2>
+
+        <div class="media-card">
+          <iframe width="100%" height="507"
+            src="https://www.youtube.com/embed/Tec-HDjT5FM"
+            title="Evidential-CEM – Skin Disease Classification Demo"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="results">
+      <div class="container">
+        <h2 class="section-title">Experimental Results</h2>
+
+        <div class="media-card">
+          <h3>1. Supervised Concept Prediction</h3>
+          <img src="images/supervised_concept_results.png">
+        </div>
+
+        <div class="media-card">
+          <h3>2. Concept Rectification</h3>
+          <img src="images/concept_rectification.png">
+        </div>
+
+        <div class="media-card">
+          <h3>3. Uncertainty-Aware Intervention</h3>
+          <img src="images/uncertainty_intervention.png">
+        </div>
+
+        <div class="media-card">
+          <h3>4. Derm7pt Diagnosis Results</h3>
+          <img src="images/derm7pt_results_1.png">
+          <img src="images/derm7pt_results_2.png">
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      © <span id="year"></span> · evi-CEM · Interpretable Medical AI Project
+    </div>
+  </footer>
+
+</div>
+
+<!-- CONTACT FLOATING -->
+<div class="contact-me">
+  <a href="https://github.com/Uyen-nt" target="_blank"
+     class="contact-icon github"><i class="fab fa-github"></i></a>
+
+
+  <a href="mailto:thuuyen030523@gmail.com"
+     class="contact-icon email">
+     <i class="fas fa-envelope"></i></a>
+
+  <a href="tel:0974455332"
+     class="contact-icon phone">
+     <i class="fas fa-phone"></i></a>
+</div>
+
+<!-- SCRIPT -->
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      e.preventDefault();
+      document.querySelector(this.getAttribute('href'))
+        .scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+</script>
+
+</body>
+</html>

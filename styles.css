@@ -93,6 +93,7 @@ section {
 /* CARD */
 .card {
   background: #eef2ff;
+  margin-bottom: 20px;
   padding: 30px;
   border-radius: 10px;
 }
